@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hangman - Start Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="blob top-left"></div>
+        <div class="blob bottom-right"></div>
+    </div>
+
+    <div class="container glass-panel fade-in">
+        <div class="header">
+            <h1>Hangman <span class="accent-text">AI</span></h1>
+            <p>Challenge the cloud-native engine.</p>
+        </div>
+
+        <form id="start-form" class="start-form">
+            <div class="input-group">
+                <label for="player_name">Player Name</label>
+                <input type="text" id="player_name" name="player_name" placeholder="Enter your alias..." required
+                    autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label>Difficulty</label>
+                <div class="difficulty-selector">
+                    <input type="radio" id="diff-easy" name="difficulty" value="easy">
+                    <label for="diff-easy" class="diff-btn">Easy</label>
+
+                    <input type="radio" id="diff-medium" name="difficulty" value="medium" checked>
+                    <label for="diff-medium" class="diff-btn">Medium</label>
+
+                    <input type="radio" id="diff-hard" name="difficulty" value="hard">
+                    <label for="diff-hard" class="diff-btn">Hard</label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn primary-btn pulse-on-hover">Start Challenge</button>
+            <div id="start-error" class="error-msg"></div>
+        </form>
+
+        <div class="footer-links">
+            <a href="/leaderboard" class="link">View Leaderboard</a>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

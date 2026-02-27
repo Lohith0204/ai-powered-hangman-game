@@ -1,0 +1,8 @@
+Flask
+supabase
+python-dotenv
+streamlit
+pandas
+plotly
+gunicorn
+streamlit-autorefresh
