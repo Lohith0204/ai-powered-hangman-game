@@ -110,10 +110,10 @@ erDiagram
 ## Demo
 
 ### Gameplay
-![Gameplay GIF](docs/demo/gameplay.gif)
+![Gameplay GIF](docs/demo/Gameplay.gif)
 
 ### Analytics Dashboard
-![Dashboard GIF](docs/demo/dashboard.gif)
+![Dashboard GIF](docs/demo/Dashboard.gif)
 
 ---
 
