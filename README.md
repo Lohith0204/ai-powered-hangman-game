@@ -5,13 +5,13 @@
 ---
 
 ### 🌐 Live Deployment
-- **Game Engine**: Deployment in progress — links will be updated soon.
-- **Analytics Dashboard**: Deployment in progress — links will be updated soon.
+- **Game Engine**: https://ai-powered-hangman-game.vercel.app/
+- **Analytics Dashboard**: https://ai-powered-hangman-game.streamlit.app/
 
 ---
 
 ## Why This Project?
-Modern applications are not just interactive — they are observable.
+Modern applications are not just interactive - they are observable.
 
 This project transforms a classic Hangman game into a data-driven platform capable of tracking player behavior, generating live analytics, and demonstrating production-grade serverless architecture patterns.
 
