@@ -153,6 +153,7 @@ ai-powered-hangman-game/
 │   ├── game.html
 │   ├── index.html
 │   └── leaderboard.html
+├── LICENSE
 ├── app.py                # Serverless Flask API Routes
 ├── database.py           # Supabase Connection Helper
 ├── game.py               # Core Game Validation Engine
